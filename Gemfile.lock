@@ -1,10 +1,11 @@
 PATH
   remote: .
   specs:
-    CampMinder (0.1.0)
+    CampMinder (0.1.1)
       active_model_serializers
       loofah
       nokogiri
+      ostruct
       virtus
 
 GEM
@@ -152,6 +153,7 @@ GEM
     nokogiri (1.16.7)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
+    ostruct (0.6.3)
     psych (5.1.2)
       stringio
     public_suffix (6.0.1)

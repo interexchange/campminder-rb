@@ -11,7 +11,7 @@ Gem::Specification.new do |spec|
   spec.summary       = "Interface for CampMinder ClientLink API."
   spec.homepage      = "https://github.com/interexchange/campminder-rb"
   spec.license       = "MIT"
-  spec.required_ruby_version = ">= 2.5", "< 4"
+  spec.required_ruby_version = ">= 2.5"
 
   spec.files         = `git ls-files -z`.split("\x0")
   spec.executables   = spec.files.grep(%r{^bin/}) { |f| File.basename(f) }
@@ -35,5 +35,6 @@ Gem::Specification.new do |spec|
   spec.add_dependency "active_model_serializers"
   spec.add_dependency "loofah"
   spec.add_dependency "nokogiri"
+  spec.add_dependency "ostruct" # Required by virtus; not bundled since Ruby 4
   spec.add_dependency "virtus"
 end
